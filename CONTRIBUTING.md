@@ -8,6 +8,6 @@
 Apache License 2.0
 NO WARRANTY OF ANY KIND see <http://www.apache.org/licenses/LICENSE-2.0>
 SPDX-License-Identifier: Apache-2.0
-lib: [`NAME`] [LEGEND]
+lib: `vk` C90 Vulkan Headers
 Ⓒ Copyright (c) [YEAR] Oleg'Ease'Kharchuk ᦒ
 ```
